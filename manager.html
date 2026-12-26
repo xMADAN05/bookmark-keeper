@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="style.css"><title>Bookmarks</title><body><div class="manager">
+<nav aria-label="Folders and tags"><label><input type="checkbox" id="theme" role="switch"> Dark mode</label><div id="nav"></div></nav>
+<main><div class="row"><input id="q" type="search" placeholder="Search title, URL, tag or note" aria-label="Search"></div>
+<div class="row"><button id="add" class="primary">Add bookmark</button><button id="import">Import from Chrome</button><a href="notes.html">Notes</a><a href="tabs.html">Tabs</a><a href="options.html">Settings and backup</a></div>
+<div class="row"><label style="margin:0"><input type="checkbox" id="every"> Select all</label><button id="move">Move</button><button id="tag">Tag</button><button id="del">Delete</button><button id="rename">Rename folder</button></div>
+<div id="list"></div></main>
+<aside><h2>Details</h2><form id="f" hidden><label>Title<input name="title"></label><label>URL<input name="url" required></label><label>Folder<input name="folder"></label>
+<label>Tags<input name="tags"></label><label>Note<textarea name="note" rows="4"></textarea></label><button class="primary">Save changes</button></form></aside>
+</div><script type="module" src="manager.js"></script>

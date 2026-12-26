@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="style.css"><title>Settings</title><body><div class="settings"><a href="manager.html">Back to bookmarks</a><h1>Settings and backup</h1><label><input type="checkbox" id="theme" role="switch"> Dark mode</label>
+<div id="status" class="muted" role="status"></div>
+<section><h2>This device</h2><label>Device name<input id="name" maxlength="40"></label></section>
+<section><h2>Google Drive</h2><label><input type="checkbox" id="drive"> Sync to Drive</label>
+<div class="row"><button id="sync" class="primary">Sync now</button><button id="out">Sign out</button></div></section>
+<section><h2>Local backup and export</h2><label><input type="checkbox" id="auto"> Daily backup to Downloads</label>
+<div class="row"><button id="backup">Back up now</button><button data-x="jsonl">Export JSONL</button><button data-x="json">Export JSON</button><button data-x="html">Export HTML</button></div></section>
+<section><h2>Restore</h2><label>From a JSON, JSONL or .gz file<input type="file" id="file" accept=".json,.jsonl,.gz"></label>
+<div class="row"><button id="list">Show remote backups</button></div><select id="remote" hidden aria-label="Remote backup"></select>
+<label><input type="checkbox" id="replace"> Replace: also delete bookmarks that aren't in the backup</label></section></div>
+<script type="module" src="options.js"></script>

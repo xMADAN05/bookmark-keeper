@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="style.css"><title>Save bookmark</title><body class="popup">
+<form id="f"><label>Title<input name="title" required></label><label>URL<input name="url" required></label>
+<label>Folder<input name="folder" placeholder="Work/Research" list="folders"></label><datalist id="folders"></datalist>
+<label>Tags<input name="tags" placeholder="dev, reading"></label><button class="primary">Save</button></form>
+<p class="row"><button id="all">Save all tabs</button><button id="open">Open manager</button><a href="notes.html" target="_blank">Notes</a> <a href="tabs.html" target="_blank">Tabs and restore</a></p>
+<label><input type="checkbox" id="theme" role="switch"> Dark mode</label><div id="status" class="muted" role="status"></div><script type="module" src="popup.js"></script>
